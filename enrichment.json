@@ -16711,5 +16711,179 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:samsungresearchamericainternship:8983802002": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"gh:samsungresearchamericainternship:8981580002": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"gh:lucidmotors:5327138007": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:planetlabs:8458370": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:andurilindustries:5296461007": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:andurilindustries:5275839007": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:rivianvw.tech:83dd563e-2fc2-433d-9c17-addfd23b57b3": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:rivianvw.tech:1f92ceaf-9471-4089-b52a-1e0abba4054c": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:rivianvw.tech:d78aaf2a-320e-4df1-bd65-f0eff11eea9c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:rivianvw.tech:d825e285-9a30-45f3-bd33-92658d8565d3": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:rivianvw.tech:f77dc3af-ef44-4e98-bdfe-3b93cfdd2f8c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:rivianvw.tech:c8cc0294-fc17-425a-895e-230f74a7880c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"ab:apex-technology-inc:aea24b77-7673-4478-83af-4f16f5337673": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:skydio:1aea0bdd-0aa0-4aa7-b472-dd849cb07408": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 41.0,
+"pay_range": [
+41.0,
+41.0
+]
+},
+"wd:zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 33.0,
+"pay_range": [
+33.0,
+33.0
+]
+},
+"ls:3c839d4f-be08-47c8-89c4-882ae06e4405": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:b6a1f705-066b-4489-b5be-15187fbb014b": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:e76e74a0-9ae8-4e87-b583-d6915f02d0c1": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:f27e8c63-ab67-479b-af77-973c1e800640": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:f73c85c4-ae49-4e55-92aa-1e7465fd69b2": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:202ef8f6-2bb8-41ca-9eaf-8f92316d97b1": {
+"clearance": false,
+"hw": true,
+"grad_bad": true,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
