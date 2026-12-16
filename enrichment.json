@@ -16639,5 +16639,77 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:samsara:8082093": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"wd:nvidia:/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"wd:analogdevices:/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"ls:56126735-cf23-41c5-b890-0028e24e6152": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:4cf0547a-6780-4728-9b65-56c110255b83": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:6613e8a2-33a6-4e4a-bf19-d42df748159a": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:7314e3a4-2f76-471a-8f89-b2a9c0ee35f1": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:b442d190-af22-4387-b1a2-a09304a92d4c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"ls:cec7d9d3-36df-4897-bc6d-17553405e2fc": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
