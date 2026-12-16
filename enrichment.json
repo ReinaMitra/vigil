@@ -16369,5 +16369,275 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:geotab:5462482008": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:samsungresearchamericainternship:8981435002": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"gh:lucidmotors:5290760007": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:rebuildmanufacturing:4764449005": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 18.0,
+"pay_range": [
+18.0,
+18.0
+]
+},
+"lv:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"lv:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"pay_range": [
+30.0,
+55.0
+]
+},
+"ab:cobot:e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 22.5,
+"pay_range": [
+20.0,
+25.0
+]
+},
+"ab:cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 52.5,
+"pay_range": [
+50.0,
+55.0
+]
+},
+"ab:cobot:f4dc3335-555e-4b6e-9b47-5340cd8bafe1": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 22.5,
+"pay_range": [
+20.0,
+25.0
+]
+},
+"ab:cobot:bd9e3402-4d7f-48ad-8ce8-febb81364b56": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 22.5,
+"pay_range": [
+20.0,
+25.0
+]
+},
+"ab:cobot:dccda7eb-ecb0-4b68-ad18-cc974c6904a5": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": true,
+"pay": 47.5,
+"pay_range": [
+45.0,
+50.0
+]
+},
+"ab:cobot:588be72a-87f1-4c61-80df-19d8656113f7": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 22.5,
+"pay_range": [
+20.0,
+25.0
+]
+},
+"ab:cobot:55e5c261-148e-4447-b1e9-b0cdb4f3df9a": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 22.5,
+"pay_range": [
+20.0,
+25.0
+]
+},
+"ab:the-exploration-company:f2896f11-11f5-4e70-95bf-ec991672bd66": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:3110c179-5239-40a6-a1e8-ba315e63e819": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:0b8e2309-9c13-43ee-a9b6-83e5e78b800e": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:db5993e3-db90-4772-a60b-484a327a7631": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:014a0753-8367-4357-9e47-3b0b76e3cc97": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:e3b4edb3-1567-41cb-a6a5-4eef063bf850": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:cb86a398-9e56-4644-8297-ccaa439a8c5e": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:dc198cf7-c338-4cf7-9262-b76278e61aa2": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:3c5a00a9-c557-474e-b553-5026464a29a4": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:6ce57eb9-1031-4e7b-bf89-f80b2e3f63c9": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:603ff757-d0e7-46fc-a15d-c9b8f2e0d12b": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:8297e0c6-6043-4aec-9bde-190b6d01bcae": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:49998826-c462-4dbb-9373-b2cc2cfd77d6": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:88acbb15-5365-4182-88cf-3b2d8c9e4286": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:3dd56665-531f-44ad-abc4-56a93b2d9f2f": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 27.0,
+"pay_range": [
+26.0,
+28.0
+]
+},
+"ls:2c5628e3-a42b-432b-9324-fa1d9e2db827": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:0861f586-7d0d-4c46-ade9-d28532d058ad": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
