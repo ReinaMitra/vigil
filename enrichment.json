@@ -17052,5 +17052,21 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"ab:the-exploration-company:57ad3844-0bc2-4884-90c3-29893feb3995": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"ls:b7f3dbd5-0708-4492-a111-ae3130edcc45": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
