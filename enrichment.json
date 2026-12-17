@@ -16885,5 +16885,92 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:figureai:4736955006": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"pay_range": [
+40.0,
+45.0
+]
+},
+"gh:figureai:4736969006": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"pay_range": [
+40.0,
+45.0
+]
+},
+"gh:figureai:4736967006": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"pay_range": [
+40.0,
+45.0
+]
+},
+"gh:figureai:4736958006": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"pay_range": [
+40.0,
+45.0
+]
+},
+"gh:planetlabs:8458657": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"lv:woven-by-toyota:1bf44129-f171-4896-ae20-5a1d6e688aaf": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:antares:08f923d7-9989-4e4e-8e45-81dbfb95e483": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"wd:nvidia:/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"ls:9073cb5c-7583-47a4-a6b6-7ce4410bcecf": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": 63.0,
+"pay_range": [
+63.0,
+63.0
+]
 }
 }
