@@ -17068,5 +17068,80 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:planetlabs:8458605": {
+"clearance": false,
+"hw": false,
+"grad_bad": true,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:planetlabs:8458485": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:planetlabs:8448331": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:planetlabs:8460762": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:planetlabs:8496900": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:planetlabs:8460869": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:planetlabs:8460944": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:c48f7dbf-55ec-40b8-a641-9b0303e457bc": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": true,
+"pay": 39.0,
+"pay_range": [
+29.0,
+49.0
+]
+},
+"ls:ac074767-ec84-4250-bda5-b6dacf8823d6": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
