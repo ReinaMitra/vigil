@@ -1,5 +1,163 @@
 [
 {
+"id": "gh:planetlabs:8458174",
+"company": "Planet",
+"title": "Intern, Electrical Engineer",
+"location": "San Francisco, CA",
+"url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
+"score": 5,
+"tier": "A",
+"posted": 1797552045.0,
+"published": 1797552045.0,
+"terms": null,
+"season": "",
+"pay": "$40/hr",
+"bigco": false,
+"geo": "us",
+"found": 1797560165.0082455,
+"delivery": "high"
+},
+{
+"id": "ls:7d3680c2-fa54-464b-bb20-68b1ed6f880e",
+"company": "Toshiba America Electronic Components",
+"title": "Firmware Engineer Intern",
+"location": "San Jose, CA",
+"url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
+"score": 4,
+"tier": "A",
+"posted": 1797551841,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "$52/hr",
+"bigco": false,
+"geo": "us",
+"found": 1797560165.0082455,
+"delivery": "high"
+},
+{
+"id": "ls:a32b719e-b507-4ecd-a63c-bf1fe1fb9826",
+"company": "Vanderlande Industries",
+"title": "Controls Support Engineer Intern",
+"location": "Remote in USA",
+"url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
+"score": 3,
+"tier": "A",
+"posted": 1797465600,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797560165.0082455,
+"delivery": "high"
+},
+{
+"id": "ls:0ca263aa-0365-439b-8e2b-8cb351afcda8",
+"company": "Hitachi",
+"title": "Robotics Intern",
+"location": "Novi, MI",
+"url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119",
+"score": 3,
+"tier": "A",
+"posted": 1797465600,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797560165.0082455,
+"delivery": "high"
+},
+{
+"id": "ls:45f79377-4c98-45ae-b680-c0ce65f499fc",
+"company": "Hitachi",
+"title": "Industrial VLM & Knowledge AI Intern",
+"location": "Novi, MI",
+"url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118",
+"score": 3,
+"tier": "A",
+"posted": 1797465600,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797560165.0082455,
+"delivery": "high"
+},
+{
+"id": "ls:0d8c708b-71a8-4682-8683-b4a31c7cf0c0",
+"company": "Extant Aerospace",
+"title": "Test Engineer Intern",
+"location": "Melbourne, FL",
+"url": "https://extantaero.bamboohr.com/careers/206/",
+"score": 0,
+"tier": "B",
+"posted": 1797551748,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797560165.0082455,
+"delivery": "board"
+},
+{
+"id": "ls:057f7de6-5970-40df-80d7-39a7a6e502fa",
+"company": "Toshiba America Electronic Components",
+"title": "Servo Engineer Intern",
+"location": "San Jose, CA",
+"url": "https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern",
+"score": 0,
+"tier": "B",
+"posted": 1797551841,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "$52/hr",
+"bigco": false,
+"geo": "us",
+"found": 1797560165.0082455,
+"delivery": "board"
+},
+{
+"id": "ls:5dd5b412-9b68-4ecc-8a0f-45c6c2c99c7d",
+"company": "Meta",
+"title": "Research Scientist Intern - Multimodal Sensor Foundation Models",
+"location": "Burlingame, CA",
+"url": "https://www.metacareers.com/jobs/1559676779328422",
+"score": 0,
+"tier": "B",
+"posted": 1797549127,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797560165.0082455,
+"delivery": "board"
+},
+{
 "id": "gh:planetlabs:8458821",
 "company": "Planet",
 "title": "Intern, Edge AI",
