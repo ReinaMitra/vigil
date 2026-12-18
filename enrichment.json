@@ -17205,5 +17205,29 @@
 52.0,
 52.0
 ]
+},
+"lv:woven-by-toyota:0ce631a1-63bd-4b02-9f53-ff2a0805cef6": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"lv:woven-by-toyota:ab01e5d9-3959-4948-b942-3a42e53747c0": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:a9bd420b-1884-4532-ac88-4a28d57df889": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
