@@ -1,5 +1,105 @@
 [
 {
+"id": "ls:824818a5-4410-4f46-b9e2-5c1ac74ea90c",
+"company": "Northrop Grumman",
+"title": "Embedded Software Engineer Intern",
+"location": "Buffalo, NY",
+"url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765",
+"score": 4,
+"tier": "A",
+"posted": 1797552000,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797607051.1331067,
+"delivery": "default"
+},
+{
+"id": "ls:fceead39-b0e5-4b02-8d4e-6728dbd1e602",
+"company": "Northrop Grumman",
+"title": "Hardware Electronics Engineer Intern",
+"location": "Buffalo, NY",
+"url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833",
+"score": 4,
+"tier": "A",
+"posted": 1797552000,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797607051.1331067,
+"delivery": "default"
+},
+{
+"id": "ls:a251a7a4-2be2-4567-8c27-fe56f705f40e",
+"company": "General Motors",
+"title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
+"location": "Sunnyvale, CA",
+"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
+"score": 3,
+"tier": "A",
+"posted": 1791158400,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797607051.1331067,
+"delivery": "board"
+},
+{
+"id": "ls:5b8f718b-3ea3-4d5e-ab10-cbb4d63bb461",
+"company": "Netflix",
+"title": "Internet Measurement Research Intern - Openconnect Edge & Traffic Control",
+"location": "LA, Los Gatos, CA",
+"url": "https://explore.jobs.netflix.net/careers/job/790320171999",
+"score": 3,
+"tier": "A",
+"posted": 1797552404,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797607051.1331067,
+"delivery": "default"
+},
+{
+"id": "ls:2fb8216a-906a-4b5f-a731-81778b96edfe",
+"company": "Northrop Grumman",
+"title": "Software Digital Engineering Intern",
+"location": "Buffalo, NY",
+"url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805",
+"score": 0,
+"tier": "B",
+"posted": 1797552000,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797607051.1331067,
+"delivery": "board"
+},
+{
 "id": "ls:a9bd420b-1884-4532-ac88-4a28d57df889",
 "company": "Lux Aeterna",
 "title": "Electrical Engineer Intern",
@@ -42637,44 +42737,6 @@
 "delivery": "board"
 },
 {
-"id": "ls:e833887c-581f-413b-a51e-ce5f540cdda1",
-"company": "Autodesk",
-"title": "Research Intern - Context and Knowledge Systems for AI",
-"location": "Remote in UK",
-"url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/United-Kingdom---Remote/Intern--Research---Context-and-Knowledge-Systems-for-AI_26WD101097-2",
-"score": 0,
-"tier": "B",
-"posted": 1792368000,
-"published": 0,
-"terms": [
-"Summer 2027"
-],
-"season": "Summer 2027",
-"pay": "",
-"bigco": false,
-"geo": "tierb",
-"found": 1792420616.0746443,
-"delivery": "board"
-},
-{
-"id": "wd:analogdevices:/job/Romania-Cluj-Napoca-Decembrie/Embedded-Software-Engineering-Intern_R267119-1",
-"company": "Analog Devices",
-"title": "Embedded Software Engineering Intern",
-"location": "Romania, Cluj-Napoca, Decembrie",
-"url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Romania-Cluj-Napoca-Decembrie/Embedded-Software-Engineering-Intern_R267119-1",
-"score": 5,
-"tier": "B",
-"posted": 0,
-"published": 0,
-"terms": null,
-"season": "",
-"pay": "",
-"bigco": true,
-"geo": "unknown",
-"found": 1792411014.8482249,
-"delivery": "board"
-},
-{
 "id": "ls:183a7c4c-19d3-4b57-85de-1ae125ee8aee",
 "company": "Johnson & Johnson",
 "title": "Electrical Engineer Intern - Robotics R&D",
@@ -45198,25 +45260,6 @@
 "season": "Summer 2027",
 "pay": "",
 "bigco": false,
-"found": 0,
-"delivery": "board"
-},
-{
-"id": "ls:a251a7a4-2be2-4567-8c27-fe56f705f40e",
-"company": "General Motors",
-"title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
-"location": "Sunnyvale, CA",
-"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
-"score": 3,
-"tier": "A",
-"posted": 1791158400,
-"published": 0,
-"terms": [
-"Summer 2027"
-],
-"season": "Summer 2027",
-"pay": "",
-"bigco": true,
 "found": 0,
 "delivery": "board"
 },
