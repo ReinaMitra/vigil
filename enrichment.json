@@ -17328,5 +17328,37 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"wd:trimble:/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"wd:trimble:/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"wd:trimble:/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"wd:trimble:/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
