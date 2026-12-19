@@ -17360,5 +17360,16 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"ls:cd733658-4163-47e0-b14d-0574aa81bb28": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 35.0,
+"pay_range": [
+35.0,
+35.0
+]
 }
 }

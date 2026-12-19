@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:cd733658-4163-47e0-b14d-0574aa81bb28",
+"company": "Astera Labs",
+"title": "Signal Integrity Engineer Intern",
+"location": "San Jose, CA",
+"url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005",
+"score": 1,
+"tier": "B",
+"posted": 1797709935,
+"published": 0,
+"terms": [
+"Fall 2027"
+],
+"season": "Fall 2027",
+"pay": "$35/hr",
+"bigco": false,
+"geo": "us",
+"found": 1797716070.1975524,
+"delivery": "board"
+},
+{
 "id": "wd:trimble:/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163",
 "company": "Trimble",
 "title": "Firmware Engineering Intern",
