@@ -17320,5 +17320,13 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"ls:b23efabf-f150-4c69-9683-c456712a00c0": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
