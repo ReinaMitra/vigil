@@ -17387,5 +17387,24 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"ls:bf3a9d5a-4f0d-43a5-96ee-75a9bb708b03": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:6dc0a0e8-53c0-41df-a270-c5d405da82d1": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 27.2,
+"pay_range": [
+25.4,
+29.0
+]
 }
 }

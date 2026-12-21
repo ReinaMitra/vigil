@@ -1,5 +1,65 @@
 [
 {
+"id": "ls:5c2257a2-a80e-4563-ae01-c16324fca5ce",
+"company": "Danaher",
+"title": "Hardware Engineer Intern",
+"location": "Vista, CA",
+"url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Hardware-Engineering-Intern_R1324660",
+"score": 4,
+"tier": "A",
+"posted": 1797811200,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797875125.139673,
+"delivery": "high"
+},
+{
+"id": "ls:bf3a9d5a-4f0d-43a5-96ee-75a9bb708b03",
+"company": "SPAICE Technology",
+"title": "Computer Vision Intern",
+"location": "London, UK",
+"url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true",
+"score": 3,
+"tier": "B",
+"posted": 1797811200,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "tierb",
+"found": 1797875125.139673,
+"delivery": "board"
+},
+{
+"id": "ls:6dc0a0e8-53c0-41df-a270-c5d405da82d1",
+"company": "Westinghouse Electric Company",
+"title": "Summer Intern - Advanced Sensors",
+"location": "Churchill, PA",
+"url": "https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors",
+"score": 0,
+"tier": "B",
+"posted": 1797868892,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "$25.4-29/hr",
+"bigco": false,
+"geo": "us",
+"found": 1797875125.139673,
+"delivery": "board"
+},
+{
 "id": "wd:micron:/job/Vimercate-MB-Italy/Intern-EDG---Robotics-UM-exploration_JR114721",
 "company": "Micron",
 "title": "Intern EDG - Robotics UM exploration",
