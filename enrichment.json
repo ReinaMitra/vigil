@@ -17710,5 +17710,62 @@
 35.0,
 40.0
 ]
+},
+"gh:samsungresearchamericainternship:8989888002": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"lv:kepler:a21a7ac3-806d-43c8-9429-e88b4bdeb4e7": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 34.375,
+"pay_range": [
+29.75,
+39.0
+]
+},
+"lv:kepler:5e0ef66e-59c3-48ba-9315-52f5c50fcd05": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 34.375,
+"pay_range": [
+29.75,
+39.0
+]
+},
+"lv:kepler:ec6697a7-745e-4ed0-90cc-4a812ef50f31": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 30.25,
+"pay_range": [
+25.25,
+35.25
+]
+},
+"ab:hadrian-automation:5925a75f-1022-4ea0-8564-9a5ebbbe9210": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:ae4e610c-7c28-465c-a2c9-138d18c8e2cf": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
