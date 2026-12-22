@@ -17699,5 +17699,16 @@
 35.0,
 43.0
 ]
+},
+"ab:cobot:cf799e53-ad85-46df-b1cd-8ff47b3b0bfa": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 37.5,
+"pay_range": [
+35.0,
+40.0
+]
 }
 }
