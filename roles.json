@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:2236a46e-85d3-4e14-9858-a09c48d22a69",
+"company": "KLA",
+"title": "Research Intern - High-Voltage Conditioning & Testing",
+"location": "Milpitas, CA",
+"url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+"score": 0,
+"tier": "B",
+"posted": 1796083200,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": true,
+"geo": "us",
+"found": 1797940836.5845194,
+"delivery": "board"
+},
+{
 "id": "ls:7bc8d316-b818-410d-8e1b-09ab571202aa",
 "company": "Intrepid Control Systems",
 "title": "Hardware Intern",
@@ -29624,104 +29644,6 @@
 "geo": "us",
 "found": 1792756927.5825438,
 "delivery": "board"
-},
-{
-"id": "ls:78faf2f2-9391-4542-b593-468ce69a67b5",
-"company": "NVIDIA",
-"title": "Mixed Signal Design Intern",
-"location": "Santa Clara, CA",
-"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502",
-"score": 1,
-"tier": "B",
-"posted": 1787097600,
-"published": 0,
-"terms": [
-"Summer 2027"
-],
-"season": "Summer 2027",
-"pay": "",
-"bigco": true,
-"geo": "us",
-"found": 1792755401.1187356,
-"delivery": "board"
-},
-{
-"id": "wd:analogdevices:/job/United-Kingdom-Newbury/Design-Verification-Engineering-Intern_R267098",
-"company": "Analog Devices",
-"title": "Design Verification Engineering Intern",
-"location": "United Kingdom, Newbury",
-"url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Newbury/Design-Verification-Engineering-Intern_R267098",
-"score": -1,
-"tier": "B",
-"posted": 0,
-"published": 0,
-"terms": null,
-"season": "",
-"pay": "",
-"bigco": true,
-"geo": "tierb",
-"found": 1792753596.5209758,
-"delivery": "board"
-},
-{
-"id": "ls:82d7fd18-fa42-400a-9f6e-ec8729206a7c",
-"company": "Smiths Detection Group",
-"title": "Technical Service Engineer",
-"location": "Pine Brook, Montville, NJ",
-"url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000148560989",
-"score": 1,
-"tier": "B",
-"posted": 1788991653,
-"published": 0,
-"terms": [
-"N/A"
-],
-"season": "N/A",
-"pay": "",
-"bigco": false,
-"geo": "us",
-"found": 1792747897.632218,
-"delivery": "board"
-},
-{
-"id": "ls:0f7a4b42-764e-46c3-bdba-f50325418faf",
-"company": "Vertiv",
-"title": "Test Engineer Intern",
-"location": "Delaware, OH",
-"url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024",
-"score": 0,
-"tier": "B",
-"posted": 1786370983,
-"published": 0,
-"terms": [
-"Summer 2027"
-],
-"season": "Summer 2027",
-"pay": "",
-"bigco": false,
-"geo": "us",
-"found": 1792744655.9833431,
-"delivery": "board"
-},
-{
-"id": "ls:b9d691cf-e9a6-406c-a287-7cd9b08afc07",
-"company": "Hewlett Packard Enterprise",
-"title": "Electrical Hardware Engineer Intern",
-"location": "Chippewa Falls, WI",
-"url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Hardware-Engineering-Intern_1213409",
-"score": 4,
-"tier": "A",
-"posted": 1792627200,
-"published": 0,
-"terms": [
-"N/A"
-],
-"season": "N/A",
-"pay": "",
-"bigco": true,
-"geo": "us",
-"found": 1792737507.3861847,
-"delivery": "default"
 },
 {
 "id": "ls:8af9387e-120b-4e72-bafe-1c85ff072299",
