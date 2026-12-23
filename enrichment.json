@@ -17829,5 +17829,73 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:queracomputinginc:5519208008": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"pay_range": [
+40.0,
+45.0
+]
+},
+"gh:samsungresearchamericainternship:8994178002": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"lv:cfsenergy:51746042-0fec-4a04-844e-0eb575a42e9a": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:overviewenergy:c6f13e87-c70c-411d-9bd3-7d3484c56849": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 35.0,
+"pay_range": [
+30.0,
+40.0
+]
+},
+"ab:overviewenergy:6e281342-406f-4e51-be30-2790461defac": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": 35.0,
+"pay_range": [
+30.0,
+40.0
+]
+},
+"ab:overviewenergy:15c4733e-c3ac-43c1-8cf6-d2442b67b0aa": {
+"clearance": false,
+"hw": false,
+"grad_bad": true,
+"grad_only": false,
+"pay": 35.0,
+"pay_range": [
+30.0,
+40.0
+]
+},
+"ab:regent:0c5d1546-fe85-400b-9b6e-834f96f89130": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
