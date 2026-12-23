@@ -17767,5 +17767,43 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"ab:heron-power:70df16c4-05c5-412a-a329-8db3c77991f1": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:2fe280fe-5031-4477-ba75-3261ae5e81fe": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 35.0,
+"pay_range": [
+35.0,
+35.0
+]
+},
+"ls:60857604-d7da-41fe-8e35-b3a28deaff9a": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 32.5,
+"pay_range": [
+25.0,
+40.0
+]
+},
+"ls:4394f2b2-b072-4aad-bea7-fef2e91ed40b": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }

@@ -1,5 +1,83 @@
 [
 {
+"id": "ab:heron-power:70df16c4-05c5-412a-a329-8db3c77991f1",
+"company": "Heron Power",
+"title": "Intern, Electronics Design Engineer, Spring 2028",
+"location": "Scotts Valley",
+"url": "https://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1",
+"score": 5,
+"tier": "A",
+"posted": 1797991113.206,
+"published": 0,
+"terms": null,
+"season": "",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797997419.2127411,
+"delivery": "high"
+},
+{
+"id": "ls:60857604-d7da-41fe-8e35-b3a28deaff9a",
+"company": "Element Biosciences",
+"title": "Embedded Systems Intern",
+"location": "San Diego, CA",
+"url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
+"score": 5,
+"tier": "A",
+"posted": 1797973284,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "$25-40/hr",
+"bigco": false,
+"geo": "us",
+"found": 1797997419.2127411,
+"delivery": "high"
+},
+{
+"id": "ls:4394f2b2-b072-4aad-bea7-fef2e91ed40b",
+"company": "Heron Power",
+"title": "Electronics Design Engineer Intern",
+"location": "Scotts Valley, CA",
+"url": "http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true",
+"score": 4,
+"tier": "A",
+"posted": 1797984000,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1797997419.2127411,
+"delivery": "high"
+},
+{
+"id": "ls:2fe280fe-5031-4477-ba75-3261ae5e81fe",
+"company": "Axon",
+"title": "2027 US Electrical Engineering Internship",
+"location": "Scottsdale, AZ",
+"url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837252003",
+"score": 5,
+"tier": "A",
+"posted": 1786141804,
+"published": 0,
+"terms": [
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "$35/hr",
+"bigco": true,
+"geo": "us",
+"found": 1797997419.2127411,
+"delivery": "board"
+},
+{
 "id": "ls:ae4e610c-7c28-465c-a2c9-138d18c8e2cf",
 "company": "Eaton",
 "title": "Electronics Hardware Engineer Intern - Research & Development Engineering",
