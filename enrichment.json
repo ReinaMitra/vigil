@@ -17897,5 +17897,100 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:samsungresearchamericainternship:8993554002": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"gh:rocketlab:8241098003": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"lv:kepler:0cfe3ce0-5f42-4e77-9c3f-c51146628307": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 34.375,
+"pay_range": [
+29.75,
+39.0
+]
+},
+"lv:kepler:d1c514de-bfb2-463b-a87d-f110ba3a8f25": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 34.375,
+"pay_range": [
+29.75,
+39.0
+]
+},
+"ab:heron-power:3960bba4-6f5b-438a-bb84-10e6e370d0b1": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:overviewenergy:a2bac66b-8d74-4f76-963c-2d193c1b4263": {
+"clearance": false,
+"hw": true,
+"grad_bad": true,
+"grad_only": false,
+"pay": 35.0,
+"pay_range": [
+30.0,
+40.0
+]
+},
+"ab:overviewenergy:fa1d2be7-8968-4ca1-b8da-84060fab8be0": {
+"clearance": false,
+"hw": true,
+"grad_bad": true,
+"grad_only": false,
+"pay": 35.0,
+"pay_range": [
+30.0,
+40.0
+]
+},
+"ab:overviewenergy:9f956f52-1058-4bd9-ba03-7fabcac1016f": {
+"clearance": false,
+"hw": false,
+"grad_bad": true,
+"grad_only": false,
+"pay": 35.0,
+"pay_range": [
+30.0,
+40.0
+]
+},
+"ls:5b15f434-0b45-4693-bdd5-1767cb190e30": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:9a564d45-4eea-446b-9617-97c5d9f2be15": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
