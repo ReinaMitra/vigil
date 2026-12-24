@@ -17992,5 +17992,29 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"lv:woven-by-toyota:53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"lv:woven-by-toyota:41da139a-0177-4968-b879-e8d4338affbc": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:356b3ff2-59b5-4d06-a6c4-be249e8c1f65": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
