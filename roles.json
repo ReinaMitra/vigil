@@ -1,5 +1,46 @@
 [
 {
+"id": "ls:7a4de131-6ae0-49e4-bb16-cf31cbe7f652",
+"company": "Primordiant",
+"title": "Robot Software Intern",
+"location": "Menlo Park, CA",
+"url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true",
+"score": 3,
+"tier": "A",
+"posted": 1797984000,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1798163745.0821092,
+"delivery": "high"
+},
+{
+"id": "ls:ab82734f-e201-47a0-b8a1-c4e341c27456",
+"company": "Dedicated Computing",
+"title": "Component Engineering Intern - BOM Change and Lifecycle",
+"location": "Waukesha, WI",
+"url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
+"score": 0,
+"tier": "B",
+"posted": 1798155359,
+"published": 0,
+"terms": [
+"Spring 2027",
+"Summer 2027"
+],
+"season": "Summer 2027",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1798163745.0821092,
+"delivery": "board"
+},
+{
 "id": "ls:8a941886-758f-4606-838c-624e65db1f94",
 "company": "Evolve Technology",
 "title": "Applied Scientist Intern - CV & Sensor Fusion",
@@ -55559,23 +55600,6 @@
 "terms": null,
 "season": "",
 "pay": "",
-"bigco": false,
-"found": 0,
-"delivery": "board"
-},
-{
-"id": "ab:fab2:d6d07a47-9501-4928-b5b9-56191e2804fc",
-"company": "Fab2",
-"title": "Electrical Engineering Intern - Winter",
-"location": "Austin",
-"url": "https://jobs.ashbyhq.com/fab2/d6d07a47-9501-4928-b5b9-56191e2804fc",
-"score": 5,
-"tier": "B",
-"posted": 1787868331.627,
-"published": 0,
-"terms": null,
-"season": "",
-"pay": "$108k-126k/yr (~$52-61/hr)",
 "bigco": false,
 "found": 0,
 "delivery": "board"
