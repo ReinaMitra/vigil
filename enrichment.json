@@ -18128,5 +18128,128 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"ls:7dc87782-d2ba-4e26-87d8-d7c994c518f8": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 34.0,
+"pay_range": [
+18.0,
+50.0
+]
+},
+"ls:127c3479-03b7-43a6-93cf-e6a2e79ae1a0": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:f2637799-d566-402a-9b41-eb28dde082b2": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:9729293c-2900-498c-a362-e48f4a061e30": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:ebf025b4-6031-4aa7-a036-944573ae9d12": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:c55372e1-7afb-4bda-be30-85236f0a05ce": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:8f9eaa80-affa-444b-82f3-94a6b03565ba": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:a2dcdbd6-ec88-4e54-95b4-eb376ff0b05b": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"ls:2ad3a6cb-0d1c-41b6-b3ae-bc790525f2ca": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:0fda2809-65dd-4e41-8786-ee88ca9c4944": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:57039d7d-2bc1-4c7c-a52a-f64968e71c3b": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:0042203d-2722-4f5c-a90d-d69dc0d9f3e8": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:af3acc3f-c274-4751-86be-5a9e2e53cd5d": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:a3f74540-fa24-4933-a9a2-d398684ffa52": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:6dd1551e-5be7-470c-88d7-67e6b2f00e6e": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
