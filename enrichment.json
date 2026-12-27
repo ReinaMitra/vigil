@@ -18927,5 +18927,40 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"wd:micron:/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": true,
+"pay": 50.24,
+"pay_range": [
+50.24,
+50.24
+]
+},
+"ls:b1447d03-7248-46d8-9f14-3ce27ed6b2b3": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:cde765d9-c93d-44d6-90ce-b197ae2c4ab8": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:93de17f4-7793-4a49-9295-aa98da2725be": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
