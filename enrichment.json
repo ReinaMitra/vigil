@@ -19158,5 +19158,70 @@
 25.0,
 25.0
 ]
+},
+"lv:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 42.5,
+"pay_range": [
+30.0,
+55.0
+]
+},
+"lv:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"lv:cfsenergy:8a8ad837-3770-444f-8c5b-ae2cf883da77": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:quantumspacellc:4571774009": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 20.0,
+"pay_range": [
+20.0,
+20.0
+]
+},
+"ls:e72b938f-9bf8-43ac-9e12-e1a5701b62bf": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 32.0,
+"pay_range": [
+28.0,
+36.0
+]
+},
+"ls:6e0cac13-1eaf-40ef-82a9-b45826a02db4": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:be9a714e-0c2e-48e5-9ddf-2893365d11ee": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
