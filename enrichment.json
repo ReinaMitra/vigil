@@ -19223,5 +19223,56 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:vast:4725862006": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:glydways:5340331007": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:cowboyspace:25fc1ea3-4811-4a81-9c31-57b2ed2652d3": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:cowboyspace:d2b9796b-4f5d-4ab3-80dc-25480f7dd8bd": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:7bb7897f-8b6d-4a77-a6e3-8317c8fe9469": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 24.5,
+"pay_range": [
+24.5,
+24.5
+]
 }
 }
