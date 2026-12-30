@@ -19282,5 +19282,59 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:rocketlab:8237280003": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:rocketlab:8246878003": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:muonspace:5341005007": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 40.0,
+"pay_range": [
+40.0,
+40.0
+]
+},
+"lv:woven-by-toyota:8a2a89e6-21ea-48ae-b62e-fec680b8aedd": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ab:skydio:8994767e-fd53-4ca2-b0ef-fe0923c1e260": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 47.0,
+"pay_range": [
+47.0,
+47.0
+]
+},
+"ls:8d561455-9827-4344-aba0-2e2eb80b3dbd": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
