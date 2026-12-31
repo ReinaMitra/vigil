@@ -19433,5 +19433,29 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"ls:9874db63-f853-490e-a876-1da229c79ae6": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:8f926926-c872-4394-a866-e10961924deb": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:153b89f0-693d-4f1e-89eb-828dfb0f7f5d": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
