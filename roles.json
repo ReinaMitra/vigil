@@ -1,5 +1,25 @@
 [
 {
+"id": "ls:1752e58f-73ae-4896-9f3a-c1add3bd13fb",
+"company": "Altera",
+"title": "Network Architecture Graduate Intern",
+"location": "San Jose, CA",
+"url": "https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Network-Architecture--Intern-_R03213",
+"score": 0,
+"tier": "B",
+"posted": 1798588800,
+"published": 0,
+"terms": [
+"N/A"
+],
+"season": "N/A",
+"pay": "",
+"bigco": false,
+"geo": "us",
+"found": 1798711748.217352,
+"delivery": "board"
+},
+{
 "id": "gh:nuro:8470421",
 "company": "Nuro",
 "title": "2027 Summer Intern, Embedded Software Engineer",
@@ -55958,23 +55978,6 @@
 "tier": "B",
 "posted": 1790980793.0,
 "published": 1788283408.0,
-"terms": null,
-"season": "",
-"pay": "",
-"bigco": false,
-"found": 0,
-"delivery": "board"
-},
-{
-"id": "gh:internshiplist2000:5360844008",
-"company": "Internship List",
-"title": "Product Coordinator Intern, Driver Compliance (Winter/January 2027, 12 Months)",
-"location": "Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada",
-"url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5360844008",
-"score": -3,
-"tier": "B",
-"posted": 1790980793.0,
-"published": 1788353584.0,
 "terms": null,
 "season": "",
 "pay": "",
