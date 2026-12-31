@@ -19387,5 +19387,51 @@
 20.0,
 20.0
 ]
+},
+"gh:samsungresearchamericainternship:9001225002": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"gh:samsungresearchamericainternship:8993715002": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": true,
+"pay": null,
+"pay_range": null
+},
+"ls:66ff1643-ca2d-40fa-b776-a8e795b3eaee": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 25.5,
+"pay_range": [
+24.0,
+27.0
+]
+},
+"ls:28c06748-ed00-4c9c-a65b-a5818daff49f": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": 33.475,
+"pay_range": [
+28.84,
+38.11
+]
+},
+"ls:47fca2ab-8b4c-4bff-b7a1-829cc3ba3f26": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
 }
 }
