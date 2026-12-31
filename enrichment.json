@@ -19336,5 +19336,56 @@
 "grad_only": false,
 "pay": null,
 "pay_range": null
+},
+"gh:nuro:8470421": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"gh:rocketlab:8246867003": {
+"clearance": false,
+"hw": true,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:8d44eb00-8cdc-47c1-8172-71206ff52b10": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:e1de0ab5-e9db-486e-aadb-78139c0944a7": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:459dc510-cb48-4caf-8161-4d8d98e97920": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": null,
+"pay_range": null
+},
+"ls:ef8e18f8-fd89-45e7-85e9-819c8df026ee": {
+"clearance": false,
+"hw": false,
+"grad_bad": false,
+"grad_only": false,
+"pay": 20.0,
+"pay_range": [
+20.0,
+20.0
+]
 }
 }

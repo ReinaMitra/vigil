@@ -2,7 +2,7 @@
 "yield_since": "2026-10-05",
 "yield": {
 "discovered_boards": {
-"scanned": 3765302,
+"scanned": 3766072,
 "A": 21,
 "B": 57
 },
@@ -67,39 +67,38 @@
 "B": 7
 },
 "listings_feed": {
-"scanned": 34639790,
-"A": 809,
-"B": 1504
+"scanned": 34648840,
+"A": 812,
+"B": 1506
 },
 "markdown_source": {
-"scanned": 32024180,
+"scanned": 32030928,
 "A": 683,
 "B": 666
 },
 "atom_feed": {
-"scanned": 647500,
+"scanned": 647600,
 "A": 0,
 "B": 43
 },
 "greenhouse": {
-"scanned": 1035124,
-"A": 193,
+"scanned": 1050529,
+"A": 195,
 "B": 194
 },
 "lever": {
-"scanned": 117202,
+"scanned": 118970,
 "A": 50,
 "B": 86
 },
 "ashby": {
-"scanned": 308730,
+"scanned": 313304,
 "A": 158,
 "B": 116
 }
 },
 "config_hash": "f2b78b0a42454bcb",
 "season_rates": [
-1.0,
 0.999,
 1.0,
 1.0,
@@ -146,6 +145,7 @@
 0.9951,
 0.999,
 1.0,
+0.9931,
 0.9931
 ]
 }
